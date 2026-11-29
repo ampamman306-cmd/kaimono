@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T12:25:46+09:00",
- "source": "LINEチラシ（ライフ阪神芦屋店）＋トクバイ（関西スーパー セルバ店）",
+ "generated_at": "2026-11-29T11:25:37+09:00",
+ "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
   {
    "id": "6b05038d24c2c70f5de729c8",
@@ -73,22 +73,6 @@
    "start": "2026-11-01",
    "end": "2027-02-28",
    "image": "https://chirashi-obs.line-scdn.net/0hJOWTRONCFWBqLQnkhFNqNzR_EggETRBvDlUcUhxsVQIcHFBeVRIYVBMlDyxFehddVTARfRBRQwAYbVFNCStSbT1GSzEiahddDRlYVgRwSi4yfhdKIzsGViosDQ"
-  },
-  {
-   "id": "kansai_766ab41bb278",
-   "store": "kansai_super_selva",
-   "name": "11/28〜11/29 チラシ",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9886471.jpg"
-  },
-  {
-   "id": "kansai_1f440c99151e",
-   "store": "kansai_super_selva",
-   "name": "11/23〜11/29 チラシ",
-   "start": "2026-11-23",
-   "end": "2026-11-29",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9875136.jpg"
   }
  ],
  "items": [
@@ -1803,48 +1787,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_766ab41bb278",
-   "name": "ピエトロドレッシングドレッシンググリーン",
-   "item_key": "ドレッシング",
-   "category": "加工食品",
-   "price": 299.0,
-   "price_tax": 322.92,
-   "quantity": "各280ml",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り,お一人様各2本限り",
-   "id": "3496a420d3"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "味の素ほんだし",
-   "item_key": "ほんだし",
-   "category": "加工食品",
-   "price": 279.0,
-   "price_tax": 301.32,
-   "quantity": "8g×20袋入",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り,お一人様3箱限り",
-   "id": "3aeb162da9"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "日清のおいしい中華そば",
-   "item_key": "カップ麺",
-   "category": "加工食品",
-   "price": 199.0,
-   "price_tax": 214.92,
-   "quantity": "各2人前",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "dd281c1d74"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
    "name": "ヤマニ井原水産塩数の子(中)化粧箱入",
    "item_key": "数の子",
    "category": "加工食品",
@@ -1911,34 +1853,6 @@
    "date_to": "2026-11-29",
    "condition": ",",
    "id": "715ea0767e"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b05038d24c2c70f5de729c8",
-   "name": "うま味 生本まぐろ入り 魚介うま味 彩り豊かな寿司盛合せ",
-   "item_key": "寿司",
-   "category": "惣菜",
-   "price": 1390.0,
-   "price_tax": 1501.0,
-   "quantity": "10貫",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11時より販売",
-   "id": "8794a83240"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b05038d24c2c70f5de729c8",
-   "name": "うま味 生本まぐろ入り 寿司盛合せ(1人前)",
-   "item_key": "寿司",
-   "category": "惣菜",
-   "price": 1990.0,
-   "price_tax": 2149.0,
-   "quantity": "16貫",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11時より販売",
-   "id": "243da49783"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2345,20 +2259,6 @@
    "date_to": "2026-12-01",
    "condition": "お1人様1点限り先着200名様",
    "id": "72ec00ea58"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "産地直送ゴマ海草たまご",
-   "item_key": "たまご",
-   "category": "日配",
-   "price": 269.0,
-   "price_tax": 290.52,
-   "quantity": "10コ入",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り,お一人様1パック限り",
-   "id": "2d974958bc"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -3005,20 +2905,6 @@
    "id": "46732fe8c2"
   },
   {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "シャウエッセン",
-   "item_key": "シャウエッセン",
-   "category": "肉",
-   "price": 299.0,
-   "price_tax": 322.92,
-   "quantity": "107g×2袋束",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "3a003aab3f"
-  },
-  {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b05038d24c2c70f5de729c8",
    "name": "亀田製菓 黒かりんとう",
@@ -3497,34 +3383,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_766ab41bb278",
-   "name": "ブロッコリー",
-   "item_key": "ブロッコリー",
-   "category": "野菜",
-   "price": 139.0,
-   "price_tax": 150.12,
-   "quantity": "1株",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "5f9b562468"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "信州えのき茸",
-   "item_key": "えのき",
-   "category": "野菜",
-   "price": 99.0,
-   "price_tax": 106.92,
-   "quantity": "1袋",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "12eca2e532"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
    "name": "はくさい",
    "item_key": "白菜",
    "category": "野菜",
@@ -3647,20 +3505,6 @@
    "date_to": "2026-12-01",
    "condition": "お1人様1点限り各1点限り",
    "id": "535367c784"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "ネスレネスカフェエクセラ",
-   "item_key": "コーヒー",
-   "category": "飲料",
-   "price": 599.0,
-   "price_tax": 646.92,
-   "quantity": "1箱(つめかえ用)100g",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "bf5158fd5f"
   },
   {
    "store": "kansai_super_selva",
@@ -3843,48 +3687,6 @@
    "date_to": "2026-11-30",
    "condition": ": null",
    "id": "52ec391148"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "うなぎ蒲焼",
-   "item_key": "うなぎ",
-   "category": "魚",
-   "price": 1290.0,
-   "price_tax": 1393.2,
-   "quantity": "大サイズ1尾",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "26bbf53bbb"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "ぶり(養殖)切身",
-   "item_key": "ぶり",
-   "category": "魚",
-   "price": 399.0,
-   "price_tax": 430.92,
-   "quantity": "100g当り",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "ccf4cb8e79"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_766ab41bb278",
-   "name": "びんちょうまぐろ(解凍)刺身用短冊",
-   "item_key": "まぐろ",
-   "category": "魚",
-   "price": 239.0,
-   "price_tax": 258.12,
-   "quantity": "100g当り",
-   "date_from": "2026-11-28",
-   "date_to": "2026-11-28",
-   "condition": "11/28限り",
-   "id": "d840809738"
   },
   {
    "store": "kansai_super_selva",
