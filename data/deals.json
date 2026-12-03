@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-03T01:56:36+09:00",
+ "generated_at": "2026-12-04T06:05:44+09:00",
  "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
+  {
+   "id": "6b0eaa096a05f4a01339a814",
+   "store": "life_hanshin_ashiya",
+   "name": "12/4(金)~ライフの有機農産物",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "image": "https://chirashi-obs.line-scdn.net/0hWXVbNE2pCHdrGxUezFZ3IDNJDx8Few14D2MBRR1aSBUdKgpdMRYMbjd8FzsabhVeDB4dbyxwHSYgagleDxZGcCh7ChIjKgZyPg4Fejd7UjkzS09JDA0BahJBXjs2"
+  },
   {
    "id": "6b0ea9f2bac27e5c4e88a944",
    "store": "life_hanshin_ashiya",
@@ -1247,76 +1255,6 @@
    "id": "007a544000"
   },
   {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "カンタン酢",
-   "item_key": "調味料",
-   "category": "加工食品",
-   "price": 238.0,
-   "price_tax": 257.0,
-   "quantity": "500ml",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "お1人様各日1点限り",
-   "id": "5c7ba4d3ac"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "ミツカン すき焼のたれ マイルド",
-   "item_key": "調味料",
-   "category": "加工食品",
-   "price": 1000.0,
-   "price_tax": 1080.0,
-   "quantity": "1000ml",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "お1人様各日1点限り",
-   "id": "2874bb7fa6"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "ミツカン 追いがつおつゆ",
-   "item_key": "調味料",
-   "category": "加工食品",
-   "price": 1000.0,
-   "price_tax": 1080.0,
-   "quantity": "1000ml",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "お1人様各日1点限り",
-   "id": "140dc0f5cf"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "ミツカン カロリーール",
-   "item_key": "調味料",
-   "category": "加工食品",
-   "price": 858.0,
-   "price_tax": 926.0,
-   "quantity": "1100ml×6",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "お1人様各日1点限り",
-   "id": "f0b7c5e34d"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "ハウス ボンカレーゴールド",
-   "item_key": "カレー",
-   "category": "加工食品",
-   "price": 119.0,
-   "price_tax": 128.0,
-   "quantity": "各1食",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "お1人様各日3点まで",
-   "id": "51a12cd461"
-  },
-  {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_e5ff1e1407e9",
    "name": "かに飯弁当",
@@ -1724,34 +1662,6 @@
   },
   {
    "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "雪印メグミルク バター入りマーガリン",
-   "item_key": "バター",
-   "category": "日配",
-   "price": 199.0,
-   "price_tax": 214.0,
-   "quantity": "280g",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "696664d990"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "雪印メグミルク ネオソフト",
-   "item_key": "マーガリン",
-   "category": "日配",
-   "price": 199.0,
-   "price_tax": 214.0,
-   "quantity": "300g",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "98355deb19"
-  },
-  {
-   "store": "life_hanshin_ashiya",
    "flyer_id": "6b0ae315379260a42b616f21",
    "name": "鎌倉13産選果 サンふじりんご",
    "item_key": "りんご",
@@ -1763,34 +1673,6 @@
    "date_to": "2026-12-04",
    "condition": "Lサイズ 2玉入1パック",
    "id": "caf00611ab"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "八女みかん",
-   "item_key": "みかん",
-   "category": "果物",
-   "price": 298.0,
-   "price_tax": 321.0,
-   "quantity": "1袋",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "df1f02bd68"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "サンふじりんご",
-   "item_key": "りんご",
-   "category": "果物",
-   "price": 158.0,
-   "price_tax": 170.0,
-   "quantity": "1玉",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "1a8255764c"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2186,48 +2068,6 @@
   },
   {
    "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "北海道産他 じゃがいも、玉ねぎ、メークイン",
-   "item_key": "じゃがいも",
-   "category": "野菜",
-   "price": 39.0,
-   "price_tax": 42.0,
-   "quantity": "各1点",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": "よりどり3点",
-   "id": "ec4fc043b2"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "熊本県産他 トマト",
-   "item_key": "トマト",
-   "category": "野菜",
-   "price": 398.0,
-   "price_tax": 429.0,
-   "quantity": "1パック",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "53a1323af8"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "北海道産他 南瓜",
-   "item_key": "かぼちゃ",
-   "category": "野菜",
-   "price": 39.0,
-   "price_tax": 42.0,
-   "quantity": "100g当り",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "7ad6c0492d"
-  },
-  {
-   "store": "life_hanshin_ashiya",
    "flyer_id": "6b0ae315379260a42b616f21",
    "name": "UCC ゴールドスペシャル(スペシャルブレンド・リッチブレンド)",
    "item_key": "コーヒー",
@@ -2267,34 +2107,6 @@
    "date_to": "2026-12-04",
    "condition": "各600ml、各3本より",
    "id": "e47d584aec"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "グリコ アーモンド効果",
-   "item_key": "アーモンドミルク",
-   "category": "飲料",
-   "price": 398.0,
-   "price_tax": 429.0,
-   "quantity": "1000ml",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "4a43958e80"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f20",
-   "name": "グリコ マイルドカフェオーレ",
-   "item_key": "コーヒー飲料",
-   "category": "飲料",
-   "price": 149.0,
-   "price_tax": 160.0,
-   "quantity": "1000ml",
-   "date_from": "2026-12-02",
-   "date_to": "2026-12-03",
-   "condition": null,
-   "id": "edc86ae678"
   },
   {
    "store": "kansai_super_selva",
@@ -2479,20 +2291,6 @@
    "id": "b63237fdbd"
   },
   {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b0ae315379260a42b616f21",
-   "name": "3日木曜日 天然ぶり照り焼き",
-   "item_key": "ぶり",
-   "category": "惣菜",
-   "price": 259.0,
-   "price_tax": 279.0,
-   "quantity": "1切",
-   "date_from": "2026-12-03",
-   "date_to": "2026-12-03",
-   "condition": "3日木曜日限り",
-   "id": "a3780127c5"
-  },
-  {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_e5ff1e1407e9",
    "name": "和歌山県産他 みかん",
@@ -2509,20 +2307,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_e5ff1e1407e9",
-   "name": "サンふじりんご大玉",
-   "item_key": "りんご",
-   "category": "果物",
-   "price": 179.0,
-   "price_tax": 193.32,
-   "quantity": "1コ",
-   "date_from": "2026-12-03",
-   "date_to": "2026-12-03",
-   "condition": "12/3限り",
-   "id": "7f259563ae"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_e5ff1e1407e9",
    "name": "ローストンカツ(解凍)",
    "item_key": "豚肉",
    "category": "肉",
@@ -2533,20 +2317,6 @@
    "date_to": "2026-12-04",
    "condition": "12/3〜4限り",
    "id": "a6135bbc47"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_e5ff1e1407e9",
-   "name": "生肉100%国産豚ミンチ",
-   "item_key": "豚ミンチ",
-   "category": "肉",
-   "price": 129.0,
-   "price_tax": 139.32,
-   "quantity": "100g当り",
-   "date_from": "2026-12-03",
-   "date_to": "2026-12-03",
-   "condition": "12/3限り",
-   "id": "10c33f13e7"
   },
   {
    "store": "kansai_super_selva",
@@ -2589,34 +2359,6 @@
    "date_to": "2026-12-04",
    "condition": "12/3〜4限り",
    "id": "05fc6c7a76"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_e5ff1e1407e9",
-   "name": "静岡加工炭火焼かつおたたき解凍",
-   "item_key": "かつおのたたき",
-   "category": "魚",
-   "price": 179.0,
-   "price_tax": 193.32,
-   "quantity": "100g当り",
-   "date_from": "2026-12-03",
-   "date_to": "2026-12-03",
-   "condition": "12/3限り",
-   "id": "62ff218dfc"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_e5ff1e1407e9",
-   "name": "刺身用短冊まぐろ",
-   "item_key": "まぐろ",
-   "category": "魚",
-   "price": 199.0,
-   "price_tax": 214.92,
-   "quantity": "100g当り",
-   "date_from": "2026-12-03",
-   "date_to": "2026-12-03",
-   "condition": "12/3限り",
-   "id": "a890e7fe37"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2785,6 +2527,20 @@
    "date_to": "2026-12-04",
    "condition": null,
    "id": "8f7518c4a6"
+  },
+  {
+   "store": "life_hanshin_ashiya",
+   "flyer_id": "6b0eaa096a05f4a01339a814",
+   "name": "有機農産物",
+   "item_key": "有機農産物",
+   "category": "野菜",
+   "price": null,
+   "price_tax": null,
+   "quantity": "農産コーナーの商品に限ります（野菜・果物・加工品）",
+   "date_from": "2026-12-04",
+   "date_to": "2026-12-06",
+   "condition": "表示価格よりレジにて1割引",
+   "id": "70eedbd759"
   },
   {
    "store": "kansai_super_selva",
