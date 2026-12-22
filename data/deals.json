@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-21T09:35:24+09:00",
- "source": "LINEチラシ（ライフ阪神芦屋店）＋トクバイ（関西スーパー セルバ店）",
+ "generated_at": "2026-12-22T11:48:19+09:00",
+ "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
   {
-   "id": "6b22c5626a05f4a0133a11dd",
+   "id": "6b254efe407593b79949f327",
    "store": "life_hanshin_ashiya",
-   "name": "12/19(土)~歳末大感謝祭第2弾",
-   "start": "2026-12-19",
+   "name": "12/22(火)売り切れご免ライフの朝市",
+   "start": "2026-12-22",
    "end": "2026-12-22",
-   "image": "https://chirashi-obs.line-scdn.net/0hx68KXkrgJxkFMjpczexYTltgIHFrUiIWYUouK3NzZ3tzAyUnXzxoAUZrPEFzYSAkUCshBH9OcXl3cmM0ZjRgFFJZeUhNdSUaXwk3LEZrOVVdYigzTCQ0L0UzPw"
+   "image": "https://chirashi-obs.line-scdn.net/0hlmp6jqrWM0JNTy4ADzxMFRAdNCojLzZNKTc6cDsOcyA7fzB_ck06dGo8Lg4WfytBLUkgdiNPLSAVFyhBBCkmXzcrZQ4Gf3drLVE0dx4JaA5jdjJoA0I9RQ0_"
   },
   {
    "id": "6b22c5626a05f4a0133a11dc",
@@ -17,6 +17,14 @@
    "start": "2026-12-19",
    "end": "2026-12-22",
    "image": "https://chirashi-obs.line-scdn.net/0hFHMpJaljGWdwCQQiuNpmMChbHg8eaRxoFHEQVQZIWQUGOBtNExAMah5uAj8CTl5NKRgIfR1iDDY7eBhOFARXYDNpGwI4OBdiJQgXalZADAQoSRVaTz0QeglTTyst"
+  },
+  {
+   "id": "6b22c5626a05f4a0133a11dd",
+   "store": "life_hanshin_ashiya",
+   "name": "12/19(土)~歳末大感謝祭第2弾",
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "image": "https://chirashi-obs.line-scdn.net/0hx68KXkrgJxkFMjpczexYTltgIHFrUiIWYUouK3NzZ3tzAyUnXzxoAUZrPEFzYSAkUCshBH9OcXl3cmM0ZjRgFFJZeUhNdSUaXwk3LEZrOVVdYigzTCQ0L0UzPw"
   },
   {
    "id": "6b22c2f8379260a42b61f31b",
@@ -89,14 +97,6 @@
    "start": "2026-11-01",
    "end": "2027-02-28",
    "image": "https://chirashi-obs.line-scdn.net/0hJOWTRONCFWBqLQnkhFNqNzR_EggETRBvDlUcUhxsVQIcHFBeVRIYVBMlDyxFehddVTARfRBRQwAYbVFNCStSbT1GSzEiahddDRlYVgRwSi4yfhdKIzsGViosDQ"
-  },
-  {
-   "id": "kansai_839bf3cee52e",
-   "store": "kansai_super_selva",
-   "name": "12/21〜12/27 チラシ",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9992903.jpg"
   }
  ],
  "items": [
@@ -1936,76 +1936,6 @@
   },
   {
    "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dd",
-   "name": "〈チリ産〉骨取り銀鮭皮付き切身(解凍・養殖)",
-   "item_key": "銀鮭",
-   "category": "魚",
-   "price": 359.0,
-   "price_tax": 387.72,
-   "quantity": "100g当り",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-21",
-   "condition": "19日(土)〜21日(月)限り",
-   "id": "f28149b5ca"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dd",
-   "name": "マルハ うす皮むき塩数の子袋入",
-   "item_key": "数の子",
-   "category": "魚",
-   "price": 1790.0,
-   "price_tax": 1933.2,
-   "quantity": "200g入1パック",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-21",
-   "condition": "19日(土)・21日(月)限り・お1人様各日2点まで",
-   "id": "fb7467574c"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dd",
-   "name": "マルハ うす皮むき塩数の子袋入",
-   "item_key": "数の子",
-   "category": "魚",
-   "price": 3500.0,
-   "price_tax": 3780.0,
-   "quantity": "200g入2パック",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-21",
-   "condition": "19日(土)・21日(月)限り・お1人様各日2点まで",
-   "id": "db38c9add8"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dd",
-   "name": "マルハ うす皮むき塩数の子袋入",
-   "item_key": "数の子",
-   "category": "魚",
-   "price": 1990.0,
-   "price_tax": 2149.2,
-   "quantity": "200g入1パック",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-21",
-   "condition": "19日(土)・21日(月)限り・お1人様各日2点まで",
-   "id": "daca16e7eb"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dd",
-   "name": "マルハ うす皮むき塩数の子袋入",
-   "item_key": "数の子",
-   "category": "魚",
-   "price": 3900.0,
-   "price_tax": 4212.0,
-   "quantity": "200g入2パック",
-   "date_from": "2026-12-19",
-   "date_to": "2026-12-21",
-   "condition": "19日(土)・21日(月)限り・お1人様各日2点まで",
-   "id": "556ad7129f"
-  },
-  {
-   "store": "life_hanshin_ashiya",
    "flyer_id": "6b22c5626a05f4a0133a11dc",
    "name": "北国産生サーモン柵(刺身用・養殖)",
    "item_key": "サーモン",
@@ -2017,90 +1947,6 @@
    "date_to": "2026-12-22",
    "condition": ":19日・20日限り",
    "id": "448019cc13"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "月曜日",
-   "item_key": "野菜",
-   "category": "その他",
-   "price": 98.0,
-   "price_tax": 105.0,
-   "quantity": "1袋",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":本日大安",
-   "id": "b58c308824"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "日清のどん兵衛カレースープの素",
-   "item_key": "カップ麺",
-   "category": "加工食品",
-   "price": 178.0,
-   "price_tax": 195.0,
-   "quantity": "各1個",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":お1人様あわせて2点限り",
-   "id": "470675893f"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "こだわり極みプリン",
-   "item_key": "プリン",
-   "category": "日配",
-   "price": 950.0,
-   "price_tax": 1026.0,
-   "quantity": "1箱",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":オハヨー乳業",
-   "id": "b5ccab21c5"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "ウィルキンソンタンサン",
-   "item_key": "炭酸水",
-   "category": "飲料",
-   "price": 69.0,
-   "price_tax": 74.0,
-   "quantity": "500ml",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":お1人様あわせて2ケース限り",
-   "id": "7cec1d610c"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "午後の紅茶",
-   "item_key": "お茶",
-   "category": "飲料",
-   "price": 199.0,
-   "price_tax": 214.0,
-   "quantity": "1.5L",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":お1人様あわせて2ケース限り",
-   "id": "cb80f74a0e"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b22c5626a05f4a0133a11dc",
-   "name": "バヤリースオレンジ",
-   "item_key": "ジュース",
-   "category": "飲料",
-   "price": 128.0,
-   "price_tax": 138.0,
-   "quantity": "1.5L",
-   "date_from": "2026-12-21",
-   "date_to": "2026-12-21",
-   "condition": ":お1人様あわせて2ケース限り",
-   "id": "af6a4f5648"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2132,6 +1978,20 @@
   },
   {
    "store": "life_hanshin_ashiya",
+   "flyer_id": "6b254efe407593b79949f327",
+   "name": "日清オイリオ 日清こめ油ブレンド",
+   "item_key": "こめ油",
+   "category": "加工食品",
+   "price": 298.0,
+   "price_tax": 321.0,
+   "quantity": "800g",
+   "date_from": "2026-12-22",
+   "date_to": "2026-12-22",
+   "condition": "お1人様1点限り 先着50名様 開店から最大お昼12時まで",
+   "id": "b5ad6eac1d"
+  },
+  {
+   "store": "life_hanshin_ashiya",
    "flyer_id": "6b22c5626a05f4a0133a11dc",
    "name": "花王アタック抗菌EX",
    "item_key": "洗剤",
@@ -2146,6 +2006,20 @@
   },
   {
    "store": "life_hanshin_ashiya",
+   "flyer_id": "6b254efe407593b79949f327",
+   "name": "スターセレクト キッチン洗剤 ライム 詰替",
+   "item_key": "キッチン洗剤",
+   "category": "日用品",
+   "price": 98.0,
+   "price_tax": 107.0,
+   "quantity": "500ml",
+   "date_from": "2026-12-22",
+   "date_to": "2026-12-22",
+   "condition": "お1人様2点まで 開店から最大お昼12時まで",
+   "id": "e1ac7a1417"
+  },
+  {
+   "store": "life_hanshin_ashiya",
    "flyer_id": "6b22c5626a05f4a0133a11dc",
    "name": "いつも新鮮旨みロース生ハム",
    "item_key": "ハム",
@@ -2157,6 +2031,34 @@
    "date_to": "2026-12-22",
    "condition": ":伊藤ハム",
    "id": "f513f7282f"
+  },
+  {
+   "store": "life_hanshin_ashiya",
+   "flyer_id": "6b254efe407593b79949f327",
+   "name": "丸大食品 いつも新鮮 ももハム3連",
+   "item_key": "ももハム",
+   "category": "肉",
+   "price": 198.0,
+   "price_tax": 213.0,
+   "quantity": "111g入",
+   "date_from": "2026-12-22",
+   "date_to": "2026-12-22",
+   "condition": "お1人様1点限り 先着30名様 開店から最大お昼12時まで",
+   "id": "59786e8524"
+  },
+  {
+   "store": "life_hanshin_ashiya",
+   "flyer_id": "6b254efe407593b79949f327",
+   "name": "群馬・埼玉産他 白ねぎ",
+   "item_key": "白ねぎ",
+   "category": "野菜",
+   "price": 79.0,
+   "price_tax": 85.0,
+   "quantity": "1本",
+   "date_from": "2026-12-22",
+   "date_to": "2026-12-22",
+   "condition": "開店から最大お昼12時まで",
+   "id": "faa7906c75"
   },
   {
    "store": "life_hanshin_ashiya",
