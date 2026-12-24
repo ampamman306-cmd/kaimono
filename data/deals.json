@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T10:35:36+09:00",
- "source": "LINEチラシ（ライフ阪神芦屋店）＋トクバイ（関西スーパー セルバ店）",
+ "generated_at": "2026-12-24T10:39:10+09:00",
+ "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
   {
    "id": "6b254f376a05f4a0133a3e68",
@@ -97,22 +97,6 @@
    "start": "2026-11-01",
    "end": "2027-02-28",
    "image": "https://chirashi-obs.line-scdn.net/0hJOWTRONCFWBqLQnkhFNqNzR_EggETRBvDlUcUhxsVQIcHFBeVRIYVBMlDyxFehddVTARfRBRQwAYbVFNCStSbT1GSzEiahddDRlYVgRwSi4yfhdKIzsGViosDQ"
-  },
-  {
-   "id": "kansai_88943ecb6391",
-   "store": "kansai_super_selva",
-   "name": "12/23〜12/25 チラシ",
-   "start": "2026-12-23",
-   "end": "2026-12-25",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/10000947.jpg"
-  },
-  {
-   "id": "kansai_839bf3cee52e",
-   "store": "kansai_super_selva",
-   "name": "12/21〜12/27 チラシ",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/9992903.jpg"
   }
  ],
  "items": [
@@ -2247,20 +2231,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_88943ecb6391",
-   "name": "たまご (ミックスサイズ)",
-   "item_key": "卵",
-   "category": "日配",
-   "price": 199.0,
-   "price_tax": 214.92,
-   "quantity": "10個入1パック",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "1家族様1パック限り、たまご以外のお買上本体価格1,000円以上で",
-   "id": "613a8fddb0"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
    "name": "明治 ブルガリアヨーグルト",
    "item_key": "ヨーグルト",
    "category": "日配",
@@ -2439,20 +2409,6 @@
    "date_to": "2026-12-25",
    "condition": "1パック",
    "id": "21b91a1c7b"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "バナナ",
-   "item_key": "バナナ",
-   "category": "果物",
-   "price": 129.0,
-   "price_tax": 139.32,
-   "quantity": "1袋",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り",
-   "id": "35546e70ab"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2789,34 +2745,6 @@
    "date_to": "2026-12-25",
    "condition": "100g",
    "id": "a6ddf43de1"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "若どりもも肉",
-   "item_key": "鶏もも",
-   "category": "肉",
-   "price": 119.0,
-   "price_tax": 128.52,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り",
-   "id": "0057d0fb69"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "豚肉ミンチ (国産)",
-   "item_key": "豚ミンチ",
-   "category": "肉",
-   "price": 129.0,
-   "price_tax": 139.32,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り",
-   "id": "1c9cbd8f7a"
   },
   {
    "store": "kansai_super_selva",
@@ -4149,20 +4077,6 @@
    "id": "e9f3905583"
   },
   {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "きゅうり",
-   "item_key": "きゅうり",
-   "category": "野菜",
-   "price": 69.0,
-   "price_tax": 74.52,
-   "quantity": "1本",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り",
-   "id": "869700cee6"
-  },
-  {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b254f376a05f4a0133a3e68",
    "name": "コカ・コーラ ゼロ、コカ・コーラ",
@@ -4483,34 +4397,6 @@
    "date_to": "2026-12-25",
    "condition": "1パック / 45g",
    "id": "7a969b239a"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "かつおたたき (解凍)",
-   "item_key": "かつお",
-   "category": "魚",
-   "price": 199.0,
-   "price_tax": 214.92,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り、刺身用短冊",
-   "id": "1dbbabc056"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "真ほっけ開き",
-   "item_key": "ほっけ",
-   "category": "魚",
-   "price": 399.0,
-   "price_tax": 430.92,
-   "quantity": "2枚入",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-23",
-   "condition": "水曜日の日替り",
-   "id": "41687d3d90"
   },
   {
    "store": "kansai_super_selva",
