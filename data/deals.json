@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:39:10+09:00",
+ "generated_at": "2026-12-25T10:31:20+09:00",
  "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
   {
@@ -971,20 +971,6 @@
   {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "イタリア産ホールトマト",
-   "item_key": "トマト缶",
-   "category": "加工食品",
-   "price": 99.0,
-   "price_tax": 106.0,
-   "quantity": "400g",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "c06149519a"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
    "name": "味の素 ポン酢ジュース",
    "item_key": "ポン酢",
    "category": "加工食品",
@@ -1587,34 +1573,6 @@
   {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "北陸圏生サーモンの込み出し巻",
-   "item_key": "サーモン",
-   "category": "惣菜",
-   "price": 1290.0,
-   "price_tax": 1393.0,
-   "quantity": "8個入",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "0f18728647"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "かに甲羅グラタン",
-   "item_key": "グラタン",
-   "category": "惣菜",
-   "price": 499.0,
-   "price_tax": 538.0,
-   "quantity": "4個入",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "c551aeaece"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
    "name": "紅鮭スモークサーモン",
    "item_key": "サーモン",
    "category": "惣菜",
@@ -1653,20 +1611,6 @@
    "date_to": "2026-12-25",
    "condition": "11時より販売",
    "id": "30d89fe5f5"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "アヒージョ",
-   "item_key": "アヒージョ",
-   "category": "惣菜",
-   "price": 1590.0,
-   "price_tax": 1717.0,
-   "quantity": "1パック",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "7c278f91bc"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2273,20 +2217,6 @@
   {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b254f376a05f4a0133a3e68",
-   "name": "長崎・熊本産他 いちご",
-   "item_key": "いちご",
-   "category": "果物",
-   "price": 698.0,
-   "price_tax": 753.0,
-   "quantity": "1パック",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日(水)・24日(木)限り、お1人様各日1パック限り、各日先着50名様",
-   "id": "f675514027"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e68",
    "name": "カットフルーツ(パイン&いちご)",
    "item_key": "カットフルーツ",
    "category": "果物",
@@ -2563,62 +2493,6 @@
    "date_to": "2026-12-25",
    "condition": "100g当り",
    "id": "6f3de9f1af"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "九州産 若どり骨付きもも（解凍品）",
-   "item_key": "鶏もも",
-   "category": "肉",
-   "price": 148.0,
-   "price_tax": 159.0,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "b4b14757d6"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "大分県産 豊後鶏骨付きもも",
-   "item_key": "鶏もも",
-   "category": "肉",
-   "price": 168.0,
-   "price_tax": 181.0,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "b84aaa3eb7"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "国内産 豚肉スペアリブ（カタバラ）",
-   "item_key": "豚肉",
-   "category": "肉",
-   "price": 680.0,
-   "price_tax": 734.0,
-   "quantity": "400g",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "3f461e2ed6"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "国内産 豚肉スペアリブ",
-   "item_key": "豚肉",
-   "category": "肉",
-   "price": 188.0,
-   "price_tax": 203.0,
-   "quantity": "100g当り",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り",
-   "id": "fa7e90f216"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -4007,20 +3881,6 @@
    "id": "0b1f2ced03"
   },
   {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b254f376a05f4a0133a3e67",
-   "name": "徳島・鳥取県産等 ブロッコリー",
-   "item_key": "ブロッコリー",
-   "category": "野菜",
-   "price": 138.0,
-   "price_tax": 149.0,
-   "quantity": "1コ",
-   "date_from": "2026-12-23",
-   "date_to": "2026-12-24",
-   "condition": "23日・24日限り、お1人様各日2点まで",
-   "id": "79fad2d8d1"
-  },
-  {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_88943ecb6391",
    "name": "アボカド",
@@ -4565,48 +4425,6 @@
    "date_to": "2026-12-25",
    "condition": "よりどり2コ",
    "id": "59b01f9e4f"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "りんご サンふじ",
-   "item_key": "りんご",
-   "category": "果物",
-   "price": 159.0,
-   "price_tax": 171.72,
-   "quantity": "1個",
-   "date_from": "2026-12-24",
-   "date_to": "2026-12-24",
-   "condition": "木曜日の日替り",
-   "id": "95475ca201"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "ブロッコリー",
-   "item_key": "ブロッコリー",
-   "category": "野菜",
-   "price": 179.0,
-   "price_tax": 193.32,
-   "quantity": "1個",
-   "date_from": "2026-12-24",
-   "date_to": "2026-12-24",
-   "condition": "木曜日の日替り",
-   "id": "72c92c82d3"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_88943ecb6391",
-   "name": "きはだまぐろ (解凍)",
-   "item_key": "まぐろ",
-   "category": "魚",
-   "price": 399.0,
-   "price_tax": 430.92,
-   "quantity": "100g当り",
-   "date_from": "2026-12-24",
-   "date_to": "2026-12-24",
-   "condition": "木曜日の日替り、刺身用短冊",
-   "id": "0433a7a9ed"
   },
   {
    "store": "life_hanshin_ashiya",
