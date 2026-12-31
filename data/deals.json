@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T11:03:39+09:00",
- "source": "LINEチラシ（ライフ阪神芦屋店）＋トクバイ（関西スーパー セルバ店）",
+ "generated_at": "2026-12-31T10:49:24+09:00",
+ "source": "LINEチラシ（ライフ阪神芦屋店）",
  "flyers": [
   {
    "id": "6b2a96aebac27e5c4e895ab2",
@@ -97,14 +97,6 @@
    "start": "2026-11-01",
    "end": "2027-02-28",
    "image": "https://chirashi-obs.line-scdn.net/0hJOWTRONCFWBqLQnkhFNqNzR_EggETRBvDlUcUhxsVQIcHFBeVRIYVBMlDyxFehddVTARfRBRQwAYbVFNCStSbT1GSzEiahddDRlYVgRwSi4yfhdKIzsGViosDQ"
-  },
-  {
-   "id": "kansai_856178d3143d",
-   "store": "kansai_super_selva",
-   "name": "12/30〜12/31 チラシ",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "image": "https://image.tokubai.co.jp/images/bargain_office_leaflets/o=true/10012812.jpg"
   }
  ],
  "items": [
@@ -1889,76 +1881,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_856178d3143d",
-   "name": "キユーピー マヨネーズ 450g",
-   "item_key": "マヨネーズ",
-   "category": "加工食品",
-   "price": 259.0,
-   "price_tax": 279.72,
-   "quantity": "450g",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・お1人様各2点限り",
-   "id": "03fe682ae6"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "マルちゃん カレーうどん・赤いきつね・緑のたぬき 各5個入",
-   "item_key": "カップ麺",
-   "category": "加工食品",
-   "price": 299.0,
-   "price_tax": 322.92,
-   "quantity": "各5個入",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・お1人様各3個限り",
-   "id": "b1f3f82ae2"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "日清オイリオ ヘルシーオフ 900g",
-   "item_key": "油",
-   "category": "加工食品",
-   "price": 259.0,
-   "price_tax": 279.72,
-   "quantity": "900g",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・お1人様1点限り",
-   "id": "b65e0569cd"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "イートアンド大阪王将 羽根つき餃子・ぷるもち水餃子 各1人前",
-   "item_key": "冷凍食品",
-   "category": "加工食品",
-   "price": 350.0,
-   "price_tax": 378.0,
-   "quantity": "各1人前",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・よりどり2コ",
-   "id": "c43035733b"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "本場炒め炒飯 470g・五目炒飯 470g",
-   "item_key": "冷凍食品",
-   "category": "加工食品",
-   "price": 379.0,
-   "price_tax": 409.32,
-   "quantity": "470g",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・お1人様各3袋限り",
-   "id": "fc8ae51ee3"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
    "name": "日清のどん兵衛 各種",
    "item_key": "カップ麺",
    "category": "加工食品",
@@ -2123,34 +2045,6 @@
    "date_to": "2026-12-31",
    "condition": "null",
    "id": "eaee2cac00"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b2a96aebac27e5c4e895ab2",
-   "name": "迎春天重",
-   "item_key": "おせち",
-   "category": "惣菜",
-   "price": 799.0,
-   "price_tax": 862.0,
-   "quantity": "1パック",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "30日限り",
-   "id": "80eded738a"
-  },
-  {
-   "store": "life_hanshin_ashiya",
-   "flyer_id": "6b2a96aebac27e5c4e895ab2",
-   "name": "北海道産 十勝黒牛の牛めし重",
-   "item_key": "弁当",
-   "category": "惣菜",
-   "price": 880.0,
-   "price_tax": 950.0,
-   "quantity": "1パック",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "30日限り、11時より販売",
-   "id": "ad46a056aa"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -2827,20 +2721,6 @@
   {
    "store": "kansai_super_selva",
    "flyer_id": "kansai_856178d3143d",
-   "name": "明治 ブルガリアヨーグルト (プレーン・脂肪0) 各400g",
-   "item_key": "ヨーグルト",
-   "category": "日配",
-   "price": 139.0,
-   "price_tax": 150.12,
-   "quantity": "各400g",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り・お1人様各3点限り",
-   "id": "99310b39e5"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
    "name": "テーブルマーク 越前そば・十割そば 各3食入",
    "item_key": "そば",
    "category": "日配",
@@ -3061,20 +2941,6 @@
    "date_to": "2026-12-31",
    "condition": "null",
    "id": "353c796607"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "バナナ (フィリピン産)",
-   "item_key": "バナナ",
-   "category": "果物",
-   "price": 99.0,
-   "price_tax": 106.92,
-   "quantity": "1袋",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り",
-   "id": "7d2549539d"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -3313,34 +3179,6 @@
    "date_to": "2026-12-31",
    "condition": "null",
    "id": "6b73a231c4"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "日本ハム シャウエッセン 107g×2袋束",
-   "item_key": "ウインナー",
-   "category": "肉",
-   "price": 299.0,
-   "price_tax": 322.92,
-   "quantity": "107g×2袋束",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り",
-   "id": "ff9530ff0c"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "伊藤ハム ロースハム・ハーフベーコン 各28g×4パック",
-   "item_key": "ハム・ベーコン",
-   "category": "肉",
-   "price": 279.0,
-   "price_tax": 301.32,
-   "quantity": "各28g×4パック",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り",
-   "id": "ab48ff466e"
   },
   {
    "store": "life_hanshin_ashiya",
@@ -4085,20 +3923,6 @@
    "id": "a99243b971"
   },
   {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "ミニトマト (熊本産他)",
-   "item_key": "ミニトマト",
-   "category": "野菜",
-   "price": 129.0,
-   "price_tax": 139.32,
-   "quantity": "100g当り",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り",
-   "id": "fb522c63f2"
-  },
-  {
    "store": "life_hanshin_ashiya",
    "flyer_id": "6b2a96aebac27e5c4e895ab2",
    "name": "ネスカフェ ゴールドブレンド コク深め 120g",
@@ -4167,20 +3991,6 @@
    "date_to": "2026-12-31",
    "condition": "null",
    "id": "18ae333299"
-  },
-  {
-   "store": "kansai_super_selva",
-   "flyer_id": "kansai_856178d3143d",
-   "name": "ネスレ ゴールドブレンド各種 80g・エコ&システムパック 95g",
-   "item_key": "コーヒー",
-   "category": "飲料",
-   "price": 799.0,
-   "price_tax": 862.92,
-   "quantity": "80g/95g",
-   "date_from": "2026-12-30",
-   "date_to": "2026-12-30",
-   "condition": "12/30限り",
-   "id": "c689c9737f"
   },
   {
    "store": "kansai_super_selva",
